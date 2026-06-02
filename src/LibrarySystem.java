@@ -1,4 +1,4 @@
-// Martin Sahadad - Huvudklass för bibliotekssystemet med meny och samlingar
+
 
 import java.util.ArrayList;
 import java.util.Scanner;
