@@ -1,3 +1,4 @@
+// Martin Sahadad - Huvudklass för bibliotekssystemet med meny och samlingar
 
 import java.util.ArrayList;
 import java.util.Scanner;
@@ -9,7 +10,6 @@ public class LibrarySystem {
     private NetworkHelper network;
     private Scanner scanner;
 
-    // Konstruktor – skapar alla objekt här istället för direkt i fälten
     public LibrarySystem() {
         books = new ArrayList<Book>();
         magazines = new ArrayList<Magazine>();
@@ -29,12 +29,12 @@ public class LibrarySystem {
             int choice = readInt("Ditt val: ");
 
             switch (choice) {
-                case 1: fetchBooks();    break;
+                case 1: fetchBooks();     break;
                 case 2: fetchMagazines(); break;
-                case 3: printBooks();    break;
+                case 3: printBooks();     break;
                 case 4: printMagazines(); break;
-                case 5: addBook();       break;
-                case 6: addMagazine();   break;
+                case 5: addBook();        break;
+                case 6: addMagazine();    break;
                 case 0:
                     System.out.println("Avslutar programmet. Hej då!");
                     running = false;
